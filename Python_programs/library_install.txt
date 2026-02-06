@@ -1,0 +1,19 @@
+1) pip3 install adafruit-io
+
+2) pip3 install Adafruit-ADS1x15
+
+3) Open Terminal and type below commands one by one:
+
+-> sudo nano /boot/config.txt
+
+add below line at the end of the config.txt file.This line will create an aditional i2c bus (bus 2) on GPIO 22 as SDA and GPIO 23 as SCL 
+dtoverlay=i2c-gpio,bus=2,i2c_gpio_delay_us=1,i2c_gpio_sda=22,i2c_gpio_scl=23
+
+After added that line press CTRL+X and then Y and then press ENTER to exit.
+
+4) Enable all interfaces in Preferences-->Raspberry pi configuration-->Interfaces.And reboot raspberry pi.
+
+5)Reboot raspberry pi.
+Open terminal and type below cmds to test i2c bus 2
+
+-> i2cdetect -y 2

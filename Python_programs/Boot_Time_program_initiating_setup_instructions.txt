@@ -1,0 +1,47 @@
+1.cmd need to run on terminal "sudo nano /etc/xdg/lxsession/LXDE-pi/autostart".
+
+
+2.Add this line to that file "@python3 <program path>/init.py"
+
+
+3.To save this Press CTRL+X and then Y. And press ENTER.
+
+
+4.create init.py with below program
+
+#start of program
+
+import subprocess
+from time import sleep
+
+sleep(5)
+
+subprocess.run(["bash", "<program path>/init.sh"])
+
+#end of program
+
+
+5.create init.sh 
+
+#start of program
+
+sudo lxterminal --working-directory=Desktop/Boot --command="python <main program path>/main_program-name.py"
+
+#end of program
+
+
+6.While running above setup it will not properly running due to the libraries used in the program not installed in lxterminal,
+So we need to install required libraries for that follow below procedure.
+
+
+7.create library.sh with below program. And run this file once. And monitor, Is that installing every library without any error.
+
+#start of program
+
+<Add the all required library installing cmds like below. The below lines are library installation for aeration and sensor module>
+sudo lxterminal --command="pip3 install adafruit-io"
+sudo lxterminal --command="pip3 install Adafruit-ADS1x15"
+
+#end of program
+
+

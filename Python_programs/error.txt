@@ -1,0 +1,18 @@
+ValueError: month must be in 1..12 
+ - Check circuit connection. Particularly RTC Module Connection.
+ 
+ADC Shows error-
+	you need to run that program in python3.
+	
+Index Error:-
+	Need to plug PH,ORP,DO sensor in correct order.
+
+OS Error:
+	Need to remove hub from circuit.Because it happens due to USB Hub.
+	
+Indentation error:
+	Remove tabs and put space instead of that. Remove also unwanted spaces or indents.
+
+ttyUSB:No such file or directory
+	Sensor not properly connected to the raspberry pi. Check the connection.
+
